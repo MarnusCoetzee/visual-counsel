@@ -16,7 +16,7 @@ this project explores:
 - shared type-safe contracts
 - product-grade frontend implementation
 
-## AI Engineer / Full-Stack AI Engineer Summary
+## Project Summary
 
 **Designed and built a multi-agent AI application that combines real-time orchestration, structured model outputs, streaming backend infrastructure, and an interactive 3D frontend for explainable decision-making.**
 
@@ -30,7 +30,7 @@ What this project demonstrates:
 - Separated **render state from orchestration logic**, keeping the 3D chamber purely presentational while backend and workflow layers own business behavior.
 - Created both a **deterministic simulation mode** for reliable demos and a **live model execution mode** for real inference.
 
-## Why This Project Is Strong Engineering Signal
+## Why This Project Was a good AI demo
 
 Most LLM demos stop at “send prompt, render answer.”
 
